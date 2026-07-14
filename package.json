@@ -1,9 +1,9 @@
 {
-  "name": "copilot-patch-v2",
-  "displayName": "Copilot Patch V2",
+  "name": "copilot-patch",
+  "displayName": "Copilot Patch",
   "description": "Function-based patching for Python",
-  "version": "1.0.0",
-  "publisher": "your-name",
+  "version": "1.0.5",
+  "publisher": "Alexander-Nilsson",
   "engines": {
     "vscode": "^1.85.0"
   },
